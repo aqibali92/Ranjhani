@@ -1,0 +1,372 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+;
+   
+
+body {
+  background: #f2f5f9;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.header {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  font-size: 28px;
+}
+
+.header p {
+  opacity: 0.9;
+  margin-top: 5px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  color: #1e3c72;
+}
+
+<div class="btn-container">
+    <button onclick="goIndex()">Home</button>
+    <button onclick="goProperty()">Property</button>
+    <button onclick="goPlot()">Plot</button>
+</div>
+
+
+.info span {
+  display: block;
+  font-weight: 600;
+  color: #555;
+}
+
+.contacts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.contacts a {
+  text-decoration: none;
+  background: #1e3c72;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  transition: 0.3s;
+
+}
+.btn-container {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.btn-container button {
+    padding: 12px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #0d6efd;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-container button:hover {
+    background-color: #084298;
+}
+
+.contacts a:hover {
+  background: #16305a;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+ter bottom */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #444;
+  padding-top: 15px;
+  margin-top: 0px;
+  font-size: 13px;
+  color: #aaa;
+}
+.img{
+    height: 10px;
+.footer-bottom{
+    height: 20px;
+    width: 100px;
+    color: #2a5298;
+}.image-box {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+..image-box {
+    display: flex;
+    gap: 10px;
+}
+
+.image-box img {
+    width: 25%;
+    height: 250px;
+    object-fit: cover;
+}
+    cursor: pointer;
+}
+
+.more-btn:hover {
+    background-color: darkblue;   
+}
+.image-box {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+@media (max-width: 500px) 
+  .header h1 {
+    font-size: 22px;
+  
+  }
+  .main-btn {
+    background: linear-gradient(45deg, #1d3fd9, #2f22a0);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.main-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.main-btn:active {
+    transform: scale(0.95);
+}
+
+.btn-container {
+  display: flex;
+  gap: 10px;
+  margin: 10px;
+}
+
+.btn-container button {
+  padding: 10px 20px;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.btn-container button:hover {
+  background-color: darkgreen;
+}
+.btn-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.btn-container button {
+    padding: 12px 25px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn-container button:hover {
+    background-color: gray;
+}.btn-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.btn-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.btn-container button {
+    padding: 12px 25px;
+    border: none;
+    background-color: rgb(12, 7, 113);
+    color:white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn-container button:hover {
+    background-color: gray;
+}
+.image-box {
+    display: flex;         */
+    flex-wrap: wrap;        
+    gap: 10px;            
+    justify-content: flex-start; 
+    align-items: flex-start;     
+}
+
+.image-box img {
+    width: 500px;           
+    height: 500px;          
+    object-fit: cover;      
+    border-radius: 5px;     
+    border: 1px solid #ccc; 
+}
+.image-flex {
+    display: flex;            
+    flex-wrap: wrap;        
+    gap: 10px;               
+    justify-content: flex-start; 
+    align-items: flex-start;     
+}
+
+.image-flex img {
+    width: 250px;           
+    height: 250px;         
+    object-fit: cover;        
+    border-radius: 5px;      
+    border: 1px solid #ccc;   
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body{
+    background: linear-gradient(to right, #e0eafc, #cfdef3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px;
+}
+
+
+.card{
+    background: white;
+    width: 500px;   
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.card h2{
+    margin-bottom: 30px;
+    color: navy;
+    font-size: 24px;
+}
+
+
+.contacts{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contacts a{
+    text-decoration: none;
+    background: navy;      
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.contacts a:hover{
+    background: #000066;
+}
+
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+     display: inline-block;
+}
+button{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #007BFF;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 10px;
+   
+}
+
+button:hover{
+    background-color: #0056b3;
+}
+.call-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 280px;
+}
+
+.call-btn {
+    text-decoration: none;
+    background-color: #28a745;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.call-btn:hover {
+    background-color: #218838;
+}
